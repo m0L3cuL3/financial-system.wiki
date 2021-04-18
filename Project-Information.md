@@ -1,10 +1,13 @@
 # Financial System | Pangantucan Community High School
 
 ## Features
-* Collection Reports. (Daily / Monthly)
-* Generate CSV type Reports.
-* Student Ledgers.
-* Handle Transactions. (Payments / Fee (not yet added))
+* Collection Reports (Daily / Monthly)
+* Generate Excel Reports
+* Student Ledgers
+* Handle Transactions (Only supports Payments for now)
+* Balance Sheet
+* Cash Flow Statement (Free Cash Flow)
+* Income Statement
 
 ## Technology Used
 * C# (.NET Framework 4.7.2)
